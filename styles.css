@@ -573,3 +573,9 @@ h2 { font-size: 1.3rem; line-height: 1.3; margin: 0 0 8px; }
   .at-a-glance dl div { grid-template-columns: 1fr; gap: 0; }
   .article-thumb { width: 56px; height: 56px; }
 }
+
+/* --- Articles 5 & 6: PDF and password categories --- */
+.badge-pdf { background: #CCFBF1; color: #0F766E; }
+.badge-passwords { background: #ECFCCB; color: #3F6212; }
+.tool-card[data-category="pdf"] { border-top: 4px solid #0D9488; }
+.tool-card[data-category="passwords"] { border-top: 4px solid #65A30D; }

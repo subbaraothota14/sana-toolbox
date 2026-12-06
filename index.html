@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Explore Tools — Sana Toolbox</title>
-<meta name="description" content="Explore free notes, writing, design, and storage tools for students, judged only by what you get without paying. Free tiers checked October and November 2026.">
+<meta name="description" content="Explore free notes, writing, design, storage, PDF, and password tools for students, judged only by what you get without paying. Free tiers checked October–December 2026.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,16 +24,16 @@
     <div class="hero-text">
       <p class="hero-kicker">Free tools for students &amp; new freelancers</p>
       <h1>Free software you can actually use</h1>
-      <p class="lede">Twenty notes, writing, design, and storage tools with free versions that really work — judged only by what you get without paying. Free tiers checked October and November 2026.</p>
-      <p class="hero-ctas"><a class="button" href="#browse">Browse all 20 tools</a> <a class="button button-secondary" href="best-free-notes-apps-for-students.html">Read the notes guide</a></p>
+      <p class="lede">Thirty notes, writing, design, storage, PDF, and password tools with free versions that really work — judged only by what you get without paying. Free tiers checked October–December 2026.</p>
+      <p class="hero-ctas"><a class="button" href="#browse">Browse all 30 tools</a> <a class="button button-secondary" href="best-free-notes-apps-for-students.html">Read the notes guide</a></p>
     </div>
     <img class="hero-image" src="images/hero.jpg" alt="Students working with laptops, notebooks, and design tools" width="1200" height="400">
   </section>
 
   <section class="stats-strip" aria-label="About this directory">
-    <div class="stat"><span class="stat-number">20</span><span class="stat-label">free tools</span></div>
-    <div class="stat"><span class="stat-number">4</span><span class="stat-label">categories</span></div>
-    <div class="stat"><span class="stat-number">Oct&ndash;Nov 2026</span><span class="stat-label">free tiers checked</span></div>
+    <div class="stat"><span class="stat-number">30</span><span class="stat-label">free tools</span></div>
+    <div class="stat"><span class="stat-number">6</span><span class="stat-label">categories</span></div>
+    <div class="stat"><span class="stat-number">Oct&ndash;Dec 2026</span><span class="stat-label">free tiers checked</span></div>
     <div class="stat"><span class="stat-number">0</span><span class="stat-label">ads, affiliate links, tracking</span></div>
   </section>
 
@@ -68,6 +68,18 @@
           <span class="category-card-text">Back up files and photos, and share them safely.</span>
         </span>
       </button>
+      <button class="category-card" type="button" data-filter-category="pdf">
+        <span class="category-card-body">
+          <span class="category-card-title">PDF <span class="category-count">5 tools</span></span>
+          <span class="category-card-text">Merge, split, compress, and edit PDFs without paying.</span>
+        </span>
+      </button>
+      <button class="category-card" type="button" data-filter-category="passwords">
+        <span class="category-card-body">
+          <span class="category-card-title">Passwords <span class="category-count">5 tools</span></span>
+          <span class="category-card-text">Keep every login safe with a free vault that fills them in.</span>
+        </span>
+      </button>
     </div>
   </section>
 
@@ -83,6 +95,8 @@
       <a class="pick-card" href="tools/inkscape.html"><span class="pick-job">Logos and icons that stay sharp</span><span class="pick-tool">Inkscape &rarr;</span></a>
       <a class="pick-card" href="tools/mega.html"><span class="pick-job">The most free cloud space</span><span class="pick-tool">MEGA &rarr;</span></a>
       <a class="pick-card" href="tools/pcloud.html"><span class="pick-job">Pay once, not every month</span><span class="pick-tool">pCloud &rarr;</span></a>
+      <a class="pick-card" href="tools/sejda.html"><span class="pick-job">Fixing text inside a PDF</span><span class="pick-tool">Sejda &rarr;</span></a>
+      <a class="pick-card" href="tools/bitwarden.html"><span class="pick-job">A free password vault that just works</span><span class="pick-tool">Bitwarden &rarr;</span></a>
     </div>
   </section>
 
@@ -90,7 +104,7 @@
 
   <div class="search-box">
     <label for="search">Search tools</label>
-    <input type="search" id="search" name="search" placeholder="Search by name, feature, or use case… e.g. offline, flashcards, grammar, paraphrase, handwriting, templates, vector, psd" autocomplete="off">
+    <input type="search" id="search" name="search" placeholder="Search by name, feature, or use case… e.g. offline, flashcards, grammar, paraphrase, handwriting, templates, vector, psd, pdf, passwords" autocomplete="off">
   </div>
 
   <div class="filters">
@@ -117,11 +131,13 @@
       <label><input type="checkbox" name="category" value="writing"> Writing</label>
       <label><input type="checkbox" name="category" value="design"> Design</label>
       <label><input type="checkbox" name="category" value="storage"> Storage</label>
+      <label><input type="checkbox" name="category" value="pdf"> PDF</label>
+      <label><input type="checkbox" name="category" value="passwords"> Passwords</label>
     </fieldset>
   </div>
 
   <div class="results-bar">
-    <p id="result-count" aria-live="polite">Showing 20 of 20 tools</p>
+    <p id="result-count" aria-live="polite">Showing 30 of 30 tools</p>
     <button class="button" type="button" id="clear-filters">Clear search and filters</button>
   </div>
 
@@ -427,6 +443,146 @@
       <p class="meta">Best for: paying once, not every month, for storage.</p>
       <p><a href="tools/pcloud.html">View details →</a></p>
     </article>
+
+        <article class="tool-card" data-name="iLovePDF" data-pricing="freemium" data-platforms="web" data-category="pdf" data-search="ilovepdf pdf merge split compress convert word excel powerpoint sign redact edit ocr 25 tools 100 mb 15 mb premium">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/ilovepdf.html">iLovePDF</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-pdf">PDF</span></p>
+        </div>
+      </div>
+      <p>A web toolbox with more than 25 PDF tools in one place: merge, split, compress, convert, sign, redact, and edit.</p>
+      <p class="free-plan"><strong>Free plan:</strong> No daily task counter; per-task size caps</p>
+      <p class="meta">Platforms: web browser; desktop and mobile apps on the paid plan.</p>
+      <p class="meta">Best for: lots of small PDF jobs through the week.</p>
+      <p><a href="tools/ilovepdf.html">View details →</a></p>
+    </article>
+
+        <article class="tool-card" data-name="Smallpdf" data-pricing="freemium" data-platforms="web" data-category="pdf" data-search="smallpdf pdf compress merge split convert edit sign forms ocr pro 2 tasks a day">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/smallpdf.html">Smallpdf</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-pdf">PDF</span></p>
+        </div>
+      </div>
+      <p>A clean, polished web suite for the everyday PDF jobs &mdash; compress, merge, split, convert, edit, sign, and fill in forms.</p>
+      <p class="free-plan"><strong>Free plan:</strong> 2 tasks a day, shared across all tools</p>
+      <p class="meta">Platforms: web browser; desktop and mobile apps on the paid plan.</p>
+      <p class="meta">Best for: one or two PDFs a day, tidiest interface.</p>
+      <p><a href="tools/smallpdf.html">View details →</a></p>
+    </article>
+
+        <article class="tool-card" data-name="Sejda" data-pricing="freemium" data-platforms="web" data-category="pdf" data-search="sejda pdf edit text forms merge split compress convert redact ocr desktop week pass">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/sejda.html">Sejda</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-pdf">PDF</span></p>
+        </div>
+      </div>
+      <p>A web and desktop PDF editor that edits the existing text inside a PDF, directly on the page.</p>
+      <p class="free-plan"><strong>Free plan:</strong> 3 tasks an hour; files up to 200 pages or 50 MB</p>
+      <p class="meta">Platforms: web browser; free desktop app.</p>
+      <p class="meta">Best for: fixing text inside a PDF.</p>
+      <p><a href="tools/sejda.html">View details →</a></p>
+    </article>
+
+        <article class="tool-card" data-name="Adobe Acrobat" data-pricing="freemium" data-platforms="web" data-category="pdf" data-search="adobe acrobat reader pdf view sign comment redact ocr certified signatures standard pro">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/adobe-acrobat.html">Adobe Acrobat</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-pdf">PDF</span></p>
+        </div>
+      </div>
+      <p>The tool from the company that created PDF: Reader for viewing and signing, plus 25+ free online tools.</p>
+      <p class="free-plan"><strong>Free plan:</strong> Reader + 25+ online tools; viewing, commenting, signing</p>
+      <p class="meta">Platforms: web browser; Acrobat Reader desktop app.</p>
+      <p class="meta">Best for: already have it, or need redaction and certified signatures.</p>
+      <p><a href="tools/adobe-acrobat.html">View details →</a></p>
+    </article>
+
+        <article class="tool-card" data-name="PDFescape" data-pricing="freemium" data-platforms="web" data-category="pdf" data-search="pdfescape pdf forms fill sign annotate create forms browser no install">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/pdfescape.html">PDFescape</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-pdf">PDF</span></p>
+        </div>
+      </div>
+      <p>One of the oldest browser-based PDF editors, built for the form-filling job &mdash; without installing anything.</p>
+      <p class="free-plan"><strong>Free plan:</strong> 10 stored files for 7 days; 10 MB and 100 pages per file</p>
+      <p class="meta">Platforms: web browser.</p>
+      <p class="meta">Best for: filling in and signing forms.</p>
+      <p><a href="tools/pdfescape.html">View details →</a></p>
+    </article>
+
+        <article class="tool-card" data-name="Bitwarden" data-pricing="freemium" data-platforms="" data-category="passwords" data-search="bitwarden password manager vault open source unlimited passwords devices passkey authenticator">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/bitwarden.html">Bitwarden</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-passwords">Passwords</span></p>
+        </div>
+      </div>
+      <p>An open-source password manager with the most complete free tier here &mdash; unlimited passwords on unlimited devices.</p>
+      <p class="free-plan"><strong>Free plan:</strong> Unlimited passwords, unlimited devices</p>
+      <p class="meta">Platforms: browser extensions and apps (article does not name specific systems).</p>
+      <p class="meta">Best for: a free plan that is simply enough.</p>
+      <p><a href="tools/bitwarden.html">View details →</a></p>
+    </article>
+
+        <article class="tool-card" data-name="Proton Pass" data-pricing="freemium" data-platforms="" data-category="passwords" data-search="proton pass password manager hide-my-email alias privacy unlimited logins passkey vault">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/proton-pass.html">Proton Pass</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-passwords">Passwords</span></p>
+        </div>
+      </div>
+      <p>A privacy-first password manager with a genuinely usable free tier &mdash; plus hide-my-email aliases no one else offers free.</p>
+      <p class="free-plan"><strong>Free plan:</strong> Unlimited logins; 10 hide-my-email aliases</p>
+      <p class="meta">Platforms: browser extensions and apps (article does not name specific systems).</p>
+      <p class="meta">Best for: throwaway email addresses as well as passwords.</p>
+      <p><a href="tools/proton-pass.html">View details →</a></p>
+    </article>
+
+        <article class="tool-card" data-name="NordPass" data-pricing="freemium" data-platforms="" data-category="passwords" data-search="nordpass password manager nordvpn unlimited passwords one device biometric">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/nordpass.html">NordPass</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-passwords">Passwords</span></p>
+        </div>
+      </div>
+      <p>A clean, simple password manager with unlimited password storage free &mdash; but only on one device at a time.</p>
+      <p class="free-plan"><strong>Free plan:</strong> Unlimited passwords; one device at a time</p>
+      <p class="meta">Platforms: not stated in the article.</p>
+      <p class="meta">Best for: living on one device.</p>
+      <p><a href="tools/nordpass.html">View details →</a></p>
+    </article>
+
+        <article class="tool-card" data-name="LastPass" data-pricing="freemium" data-platforms="" data-category="passwords" data-search="lastpass password manager vault autofill generator dark web monitoring breach">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/lastpass.html">LastPass</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-passwords">Passwords</span></p>
+        </div>
+      </div>
+      <p>The best-known name in password managers &mdash; but its free plan makes you choose between your computer and your phone.</p>
+      <p class="free-plan"><strong>Free plan:</strong> Unlimited passwords; one device type only</p>
+      <p class="meta">Platforms: not stated in the article.</p>
+      <p class="meta">Best for: one device type, already know it.</p>
+      <p><a href="tools/lastpass.html">View details →</a></p>
+    </article>
+
+        <article class="tool-card" data-name="Keeper" data-pricing="freemium" data-platforms="" data-category="passwords" data-search="keeper password manager vault compliance fips 140-3 security unlimited">
+      <div class="tool-card-head">
+        <div class="tool-card-head-text">
+          <h2><a href="tools/keeper.html">Keeper</a></h2>
+          <p><span class="badge badge-freemium">Freemium</span> <span class="badge badge-passwords">Passwords</span></p>
+        </div>
+      </div>
+      <p>A security-first password manager with the deepest compliance credentials here &mdash; and the thinnest free plan.</p>
+      <p class="free-plan"><strong>Free plan:</strong> 10 passwords on one mobile device</p>
+      <p class="meta">Platforms: not stated in the article. Free plan is mobile only.</p>
+      <p class="meta">Best for: ready to pay for the strongest compliance story.</p>
+      <p><a href="tools/keeper.html">View details →</a></p>
+    </article>
   </div>
 
   <div class="empty-state" id="empty-state" hidden>
@@ -439,14 +595,14 @@
     <p class="pick-intro">A small directory can only earn trust by being straight about how it works.</p>
     <div class="how-grid">
       <div class="how-step"><span class="how-number">1</span><h3>We use the free version</h3><p>Every tool here was judged only by what you get without paying. No trial, no paid plan.</p></div>
-      <div class="how-step"><span class="how-number">2</span><h3>We check the pricing page</h3><p>Free tiers were checked in October and November 2026, against each tool&rsquo;s own pricing page.</p></div>
+      <div class="how-step"><span class="how-number">2</span><h3>We check the pricing page</h3><p>Free tiers were checked in October&ndash;December 2026, against each tool&rsquo;s own pricing page.</p></div>
       <div class="how-step"><span class="how-number">3</span><h3>We list the real limits</h3><p>The caps that actually get in your way &mdash; storage, uploads, history, AI use &mdash; are on every tool page, not buried.</p></div>
       <div class="how-step"><span class="how-number">4</span><h3>We keep it current</h3><p>Free tiers change. If a limit here no longer matches the tool&rsquo;s pricing page, the pricing page is right.</p></div>
     </div>
     <p class="how-note"><strong>No paid rankings.</strong> No tool paid to be listed here or to rank higher. There are no ads, no affiliate links, and no tracking anywhere on this site.</p>
   </section>
 
-  <p class="note">Sources: the approved articles “Best Free Notes Apps for Students (Tested on the Free Version),” “Best Free Writing Help Tools for Students and New Freelancers (Tested on the Free Version),” and “Best Free Design Tools for Students and New Freelancers (Tested on the Free Version),” plus Article 4, “Best Free Storage and Backup Tools for Students and New Freelancers (Tested on the Free Version).” Free tiers checked October and November 2026. If a limit here no longer matches the tool's pricing page, the pricing page is right. The articles give no official website links, so none are listed on the tool pages. No ads, no affiliate links, no tracking.</p>
+  <p class="note">Sources: the approved articles “Best Free Notes Apps for Students (Tested on the Free Version),” “Best Free Writing Help Tools for Students and New Freelancers (Tested on the Free Version),” and “Best Free Design Tools for Students and New Freelancers (Tested on the Free Version),” plus Article 4, “Best Free Storage and Backup Tools for Students and New Freelancers (Tested on the Free Version),” Article 5, “Best Free PDF Tools for Students and New Freelancers (Tested on the Free Version),” and Article 6, “Best Free Password Managers for Students and New Freelancers (Tested on the Free Version).” Free tiers checked October–December 2026. If a limit here no longer matches the tool's pricing page, the pricing page is right. The articles give no official website links, so none are listed on the tool pages. No ads, no affiliate links, no tracking.</p>
 
   <footer class="site-footer">
     <p>Sana Toolbox — No ads, no affiliate links, no tracking.</p>
